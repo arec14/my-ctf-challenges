@@ -7,5 +7,5 @@
 
 |Name|Category|Difficulty|CTF|About|
 |---|---|---|---|---|
-|[]|Web|Easy|YISF|Simple ejs SSTI|
-||Web|Easy|YISF|js2py sandbox escape 1-day|
+|Simple Calculator|Web|Easy|YISF|Simple ejs SSTI|
+|EscapeBox|Web|Easy|YISF|js2py sandbox escape 1-day|
